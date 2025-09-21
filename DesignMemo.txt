@@ -1,0 +1,14 @@
+Why is a stack the right choice for undo/redo?
+Why is a queue better suited for the help desk?
+How do your implementations differ from Python’s built-in lists?
+
+The biggest difference that I see between a stack and a queue is the order of removing data after it is inserted.  
+A stack makes me think of a stack of books on a desk.  When I add a new book to the stack I am placing it on the
+top of the stack.  When I take a book off the stack, I am retrieving the last one that I placed on the stack.  
+This is the principal called LIFO for last-in, first-out.  This makes sense for undo/redo because I am always 
+undoing the last action that I took.  In contrast a queue uses FIFO or First-In, First-Out.  It makes sense for 
+things where order matters.  For this I think of waiting in line to checkout.  Whoever gets in the line first 
+should be the next one to check out.  For a help desk, this makes sense as the tickets should be addressed in 
+the order they are received.  Coding our own classes instead of using Python's built in lists give us more control 
+over what happens when actions are performed and also allows us more control over operational controls like 
+memory and processing requirements.

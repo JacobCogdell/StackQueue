@@ -1,0 +1,335 @@
+--- Undo/Redo Manager ---
+1. Perform action
+2. Undo
+3. Redo
+4. View Undo Stack
+5. View Redo Stack
+6. Exit
+Select an option: 1
+Describe the action (e.g., Insert 'a'): Say Hello
+Action performed: Say Hello
+
+--- Undo/Redo Manager ---
+1. Perform action
+2. Undo
+3. Redo
+4. View Undo Stack
+5. View Redo Stack
+6. Exit
+Select an option: 1
+Describe the action (e.g., Insert 'a'): Shake hands
+Action performed: Shake hands
+
+--- Undo/Redo Manager ---
+1. Perform action
+2. Undo
+3. Redo
+4. View Undo Stack
+5. View Redo Stack
+6. Exit
+Select an option: 1
+Describe the action (e.g., Insert 'a'): High Five
+Action performed: High Five
+
+--- Undo/Redo Manager ---
+1. Perform action
+2. Undo
+3. Redo
+4. View Undo Stack
+5. View Redo Stack
+6. Exit
+Select an option: 4
+
+Undo Stack:
+High Five -> Shake hands -> Say Hello
+
+--- Undo/Redo Manager ---
+1. Perform action
+2. Undo
+3. Redo
+4. View Undo Stack
+5. View Redo Stack
+6. Exit
+Select an option: 2
+Action undone: High Five
+
+--- Undo/Redo Manager ---
+1. Perform action
+2. Undo
+3. Redo
+4. View Undo Stack
+5. View Redo Stack
+6. Exit
+Select an option: 4
+
+Undo Stack:
+Shake hands -> Say Hello
+
+--- Undo/Redo Manager ---
+1. Perform action
+2. Undo
+3. Redo
+4. View Undo Stack
+5. View Redo Stack
+6. Exit
+Select an option: 2
+Action undone: Shake hands
+
+--- Undo/Redo Manager ---
+1. Perform action
+2. Undo
+3. Redo
+4. View Undo Stack
+5. View Redo Stack
+6. Exit
+Select an option: 4
+
+Undo Stack:
+Say Hello
+
+--- Undo/Redo Manager ---
+1. Perform action
+2. Undo
+3. Redo
+4. View Undo Stack
+5. View Redo Stack
+6. Exit
+Select an option: 3
+Action redone: Shake hands
+
+--- Undo/Redo Manager ---
+1. Perform action
+2. Undo
+3. Redo
+4. View Undo Stack
+5. View Redo Stack
+6. Exit
+Select an option: 5
+
+Redo Stack:
+High Five
+
+--- Undo/Redo Manager ---
+1. Perform action
+2. Undo
+3. Redo
+4. View Undo Stack
+5. View Redo Stack
+6. Exit
+Select an option: 4
+
+Undo Stack:
+Shake hands -> Say Hello
+
+--- Undo/Redo Manager ---
+1. Perform action
+2. Undo
+3. Redo
+4. View Undo Stack
+5. View Redo Stack
+6. Exit
+Select an option: 4
+
+Undo Stack:
+Shake hands -> Say Hello
+
+--- Undo/Redo Manager ---
+1. Perform action
+2. Undo
+3. Redo
+4. View Undo Stack
+5. View Redo Stack
+6. Exit
+Select an option: 2
+Action undone: Shake hands
+
+--- Undo/Redo Manager ---
+1. Perform action
+2. Undo
+3. Redo
+4. View Undo Stack
+5. View Redo Stack
+6. Exit
+Select an option: 4
+
+Undo Stack:
+Say Hello
+
+--- Undo/Redo Manager ---
+1. Perform action
+2. Undo
+3. Redo
+4. View Undo Stack
+5. View Redo Stack
+6. Exit
+Select an option: 2
+Action undone: Say Hello
+
+--- Undo/Redo Manager ---
+1. Perform action
+2. Undo
+3. Redo
+4. View Undo Stack
+5. View Redo Stack
+6. Exit
+Select an option: 4
+
+Undo Stack:
+Stack is empty
+
+--- Undo/Redo Manager ---
+1. Perform action
+2. Undo
+3. Redo
+4. View Undo Stack
+5. View Redo Stack
+6. Exit
+Select an option: 6
+Exiting Undo/Redo Manager.
+PS C:\GIT\StackQueue>
+
+
+
+--- Help Desk Ticketing System ---
+1. Add customer
+2. Help next customer
+3. View next customer
+4. View all waiting customers
+5. Exit
+Select an option: 1
+Enter customer name: Jacob
+Jacob added to the queue.
+
+--- Help Desk Ticketing System ---
+1. Add customer
+2. Help next customer
+3. View next customer
+4. View all waiting customers
+5. Exit
+Select an option: 1
+Enter customer name: Liz
+Liz added to the queue.
+
+--- Help Desk Ticketing System ---
+1. Add customer
+2. Help next customer
+3. View next customer
+4. View all waiting customers
+5. Exit
+Select an option: 1
+Enter customer name: Wilson
+Wilson added to the queue.
+
+--- Help Desk Ticketing System ---
+1. Add customer
+2. Help next customer
+3. View next customer
+4. View all waiting customers
+5. Exit
+Select an option: 1
+Enter customer name: Tommy
+Tommy added to the queue.
+
+--- Help Desk Ticketing System ---
+1. Add customer
+2. Help next customer
+3. View next customer
+4. View all waiting customers
+5. Exit
+Select an option: 4
+
+Waiting customers:
+Jacob -> Liz -> Wilson -> Tommy
+
+--- Help Desk Ticketing System ---
+1. Add customer
+2. Help next customer
+3. View next customer
+4. View all waiting customers
+5. Exit
+Select an option: 3
+Next customer: Jacob
+
+--- Help Desk Ticketing System ---
+1. Add customer
+2. Help next customer
+3. View next customer
+4. View all waiting customers
+5. Exit
+Select an option: 2
+Helping customer: Jacob
+
+--- Help Desk Ticketing System ---
+1. Add customer
+2. Help next customer
+3. View next customer
+4. View all waiting customers
+5. Exit
+Select an option: 2
+Helping customer: Liz
+
+--- Help Desk Ticketing System ---
+1. Add customer
+2. Help next customer
+3. View next customer
+4. View all waiting customers
+5. Exit
+Select an option: 3
+Next customer: Wilson
+
+--- Help Desk Ticketing System ---
+1. Add customer
+2. Help next customer
+3. View next customer
+4. View all waiting customers
+5. Exit
+Select an option: 4
+
+Waiting customers:
+Wilson -> Tommy
+
+--- Help Desk Ticketing System ---
+1. Add customer
+2. Help next customer
+3. View next customer
+4. View all waiting customers
+5. Exit
+Select an option: 2
+Helping customer: Wilson
+
+--- Help Desk Ticketing System ---
+1. Add customer
+2. Help next customer
+3. View next customer
+4. View all waiting customers
+5. Exit
+Select an option: 2
+Helping customer: Tommy
+
+--- Help Desk Ticketing System ---
+1. Add customer
+2. Help next customer
+3. View next customer
+4. View all waiting customers
+5. Exit
+Select an option: 2
+No customers in the queue.
+
+--- Help Desk Ticketing System ---
+1. Add customer
+2. Help next customer
+3. View next customer
+4. View all waiting customers
+5. Exit
+Select an option: 3
+No customers in the queue.
+
+--- Help Desk Ticketing System ---
+1. Add customer
+2. Help next customer
+3. View next customer
+4. View all waiting customers
+5. Exit
+Select an option: 5
+Exiting Help Desk System.
+PS C:\GIT\StackQueue> 
